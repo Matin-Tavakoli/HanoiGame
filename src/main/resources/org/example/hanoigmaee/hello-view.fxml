@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Cylinder?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<Pane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: #d8f3dc;" stylesheets="@../../../style.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.hanoigmaee.HelloController">
+    <children>
+        <Cylinder height="300.0" layoutX="398.0" layoutY="397.0" radius="10.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#6d6d6d" height="303.0" layoutX="388.0" layoutY="246.0" stroke="BLACK" strokeType="INSIDE" width="20.0" />
+        <Cylinder height="300.0" layoutX="630.0" layoutY="397.0" radius="10.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#6d6d6d" height="300.0" layoutX="620.0" layoutY="247.0" stroke="BLACK" strokeType="INSIDE" width="20.0" />
+        <Cylinder height="300.0" layoutX="170.0" layoutY="397.0" radius="10.0" />
+        <Rectangle arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#6d6d6d" height="299.0" layoutX="160.0" layoutY="248.0" stroke="BLACK" strokeType="INSIDE" width="20.0" />
+        <TextField fx:id="txtNumber" alignment="CENTER" layoutX="647.0" layoutY="94.0" prefHeight="25.0" prefWidth="140.0" promptText="تعداد حلقه ها را وارد کنید " style="-fx-background-color: #1b4332; -fx-alignment: center;" styleClass="text-field" text="9">
+            <font>
+                <Font size="15.0" />
+            </font></TextField>
+        <Button fx:id="btnConfrim" layoutX="580.0" layoutY="94.0" mnemonicParsing="false" onAction="#setNumOfRings" prefHeight="25.0" prefWidth="60.0" style="-fx-border-radius: 3px; -fx-background-color: #1b4332; -fx-text-fill: #74c69d;" text="اعمال">
+            <font>
+                <Font size="15.0" />
+            </font></Button>
+        <Label layoutX="347.0" layoutY="6.0" style="-fx-text-fill: #1b4332;" text="برج هانوی" textAlignment="CENTER">
+            <font>
+                <Font size="29.0" />
+            </font>
+        </Label>
+        <VBox fx:id="vDiskes1" alignment="BOTTOM_CENTER" layoutX="52.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0">
+            <children>
+                <Cylinder fx:id="d1" height="20.0" radius="20.0" />
+                <Cylinder fx:id="d2" height="20.0" radius="30.0" />
+                <Cylinder fx:id="d3" height="20.0" radius="40.0" />
+                <Cylinder fx:id="d4" height="20.0" radius="50.0" />
+                <Cylinder fx:id="d5" height="20.0" radius="60.0" />
+                <Cylinder fx:id="d6" height="20.0" radius="70.0" />
+                <Cylinder fx:id="d7" height="20.0" radius="80.0" />
+                <Cylinder fx:id="d8" height="20.0" radius="90.0" />
+                <Cylinder fx:id="d9" height="20.0" radius="100.0" />
+            </children>
+        </VBox>
+        <VBox fx:id="vColor1" alignment="BOTTOM_CENTER" layoutX="52.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0">
+            <children>
+                <Rectangle fx:id="r1" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="WHITE" height="20.0" stroke="BLACK" strokeType="INSIDE" width="40.0" />
+                <Rectangle fx:id="r2" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#1100ff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="60.0" />
+                <Rectangle fx:id="r3" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#c11fff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="80.0" />
+                <Rectangle fx:id="r4" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#ff1fb6" height="20.0" stroke="BLACK" strokeType="INSIDE" width="100.0" />
+                <Rectangle fx:id="r5" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#ff1f1f" height="20.0" stroke="BLACK" strokeType="INSIDE" width="120.0" />
+                <Rectangle fx:id="r6" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#ffab1f" height="20.0" stroke="BLACK" strokeType="INSIDE" width="140.0" />
+                <Rectangle fx:id="r7" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#e5ff00" height="20.0" stroke="BLACK" strokeType="INSIDE" width="160.0" />
+                <Rectangle fx:id="r8" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#1fff62" height="20.0" stroke="BLACK" strokeType="INSIDE" width="180.0" />
+                <Rectangle fx:id="r9" arcHeight="5.0" arcWidth="5.0" blendMode="OVERLAY" fill="#00beff" height="20.0" stroke="BLACK" strokeType="INSIDE" width="200.0" />
+            </children>
+        </VBox>
+        <VBox fx:id="vDiskes2" alignment="BOTTOM_CENTER" layoutX="280.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0" />
+        <VBox fx:id="vColor2" alignment="BOTTOM_CENTER" layoutX="280.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0" />
+        <VBox fx:id="vDiskes3" alignment="BOTTOM_CENTER" layoutX="512.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0" />
+        <VBox fx:id="vColor3" alignment="BOTTOM_CENTER" layoutX="512.0" layoutY="248.0" prefHeight="299.0" prefWidth="237.0" spacing="10.0" />
+        <Button layoutX="453.0" layoutY="94.0" mnemonicParsing="false" onAction="#autoSolver" style="-fx-background-color: #1b4332; -fx-text-fill: #74c69d;" text="حل خودکار">
+            <font>
+                <Font name="System Bold" size="15.0" />
+            </font>
+        </Button>
+      <Label fx:id="txtMove" layoutX="346.0" layoutY="100.0" style="-fx-text-fill: #1b4332;" text="تعداد حرکت ها : 0" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+    </children>
+</Pane>
